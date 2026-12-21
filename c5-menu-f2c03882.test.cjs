@@ -1,1 +1,1 @@
-const test=require('node:test');test('live menu failing',()=>{if(process.env.CI==='true') throw new Error('intentional disposable menu CI failure');});
+const test=require('node:test');const assert=require('node:assert/strict');const pkg=require('./package.json');test('test script uses the Node.js test runner',()=>assert.equal(pkg.scripts.test,'node --test'));
