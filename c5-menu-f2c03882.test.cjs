@@ -1,0 +1,1 @@
+const test=require('node:test');const assert=require('node:assert/strict');const pkg=require('./package.json');test('test script uses the Node.js test runner',()=>assert.equal(pkg.scripts.test,'node --test'));
